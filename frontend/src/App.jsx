@@ -36,7 +36,7 @@ function App() {
       formData.append('job_description', jobDescription)
 
       const response = await fetch(
-        'http://127.0.0.1:5000/api/analyze-resume',
+        'https://resumeai-backend-rlaq.onrender.com/api/analyze-resume',
         {
           method: 'POST',
           body: formData
